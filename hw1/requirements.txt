@@ -1,0 +1,5 @@
+datasets==4.4.1
+ipykernel==7.1.0
+matplotlib==3.10.7
+pandas==2.3.3
+scikit-learn==1.7.2
